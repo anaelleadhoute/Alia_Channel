@@ -47,6 +47,7 @@ HEYGEN_VIDEO_IDS = [
     "803317785bae4a5f890dbe4d71cd0ab7",  # Alia Tip: Rav-Kav Geographic Profile
     "1fbc133d80e04cca9b340ba5d112ace2",  # Astuces bancaires en Israël pour les nouveaux arrivants
     "38e49a2019c24ae1add9d7c1d4f45b71",  # Aimer deux endroits à la fois
+    "791239d7340f45e5877525667edc8faf",  # La coupa trolim expliquée
     "b12ce495e02540c2baa1f59dc33cba3b",  # Le deuil silencieux de l'alya
     "36ef0e1df98843ecb1b2047654d8231e",  # Super-Pharm: Votre Astuce Économie
     "43d4bd6e34c14e638dbf193d7f11325d",  # ALIA — Comprendre un message vocal en hébreu
