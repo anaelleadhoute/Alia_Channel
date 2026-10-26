@@ -299,7 +299,7 @@ async def fire_scheduled_heygen():
         async with get_db() as db:
             if result.get("ok"):
                 await db.execute(
-                    "UPDATE scheduled_heygen_posts SET sent = 1, media_id = ?, permalink = ? WHERE id = ?",
+                    "UPDATE scheduled_heygen_posts SET sent = 1, media_id = ?, permalink = ?, error = NULL WHERE id = ?",
                     (result.get("media_id"), result.get("permalink"), post_id),
                 )
                 fired += 1
