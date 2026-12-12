@@ -438,6 +438,11 @@ async def send_next_from_queue(category: str):
         except Exception as e:
             errors.append(f"RU: {e}")
 
+    if not sent_fr and not sent_ru:
+        # Leave it pending so the next scheduled run retries it, instead of
+        # silently consuming it (this lost 12 posts during a WhatsApp outage).
+        return {"status": "error", "category": category, "queue_order": item["queue_order"], "errors": errors}
+
     now = datetime.utcnow().isoformat()
     async with get_db() as db:
         await db.execute(
